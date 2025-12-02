@@ -1,4 +1,4 @@
-# 🛡️ File Integrity Checker — CyberWraith
+# 🛡️ File Integrity Checker by CyberWraith
 
 A lightweight, GUI-based file integrity monitoring tool that helps users detect unauthorized changes to files and folders using **SHA-256 hashing**.
 

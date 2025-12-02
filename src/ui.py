@@ -1,9 +1,3 @@
-# src/ui.py
-"""
-Full UI module for File Integrity Checker (reconstructed from fic_gui.py).
-Put this file in src/ and make sure hash_utils.py and integrity_core.py
-are also in the same package.
-"""
 
 import os
 import re
@@ -325,7 +319,7 @@ class IntegrityCheckerGUI:
     def _ask_yesno(self, title, message, w=560, h=260):
         """
         Generic small yes/no dialog (legacy compact one).
-        We'll still use show_update_confirmation for Update confirmation.
+        Still uses show_update_confirmation for Update confirmation.
         """
         result = {"val": False}
         dlg = tb.Toplevel(self.root)
@@ -1313,10 +1307,9 @@ class IntegrityCheckerGUI:
 
 # ---------------- Run (if executed directly) ----------------
 if __name__ == "__main__":
-    # allow running ui.py directly for local dev (not as package)
+    
     try:
-        # If running as a module (package), the relative imports will fail here,
-        # so we guard by ensuring appdata directories exist via get_appdata_base.
+        
         get_appdata_base()
     except Exception:
         pass
